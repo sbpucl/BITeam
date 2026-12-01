@@ -1,0 +1,1 @@
+The shiny app allows for user to interactively explore the different microbial --> neuronal and neuronal --> microbial signalling axis that modulate signalling cascades in the host or promote landscaping of the microbial niche in healthy individuals.
