@@ -1,0 +1,16 @@
+name: pokemon3d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas>=2.3
+  - numpy>=2.2
+  - scipy>=1.15
+  - scikit-learn>=1.7
+  - biopython>=1.85
+  - matplotlib>=3.10
+  - pymol-open-source>=3.1
+  - pip
+  - pip:
+      # variance component test used by the bundle's VCT.py
+      - fastlmmclib==0.0.8
