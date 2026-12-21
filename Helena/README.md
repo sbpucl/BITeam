@@ -14,6 +14,7 @@ Research Environment (GEL RE, LSF), the UCL CS cluster (SGE) or a local machine.
 | `brainage_prs/` | PRS against predicted brain-age gap in ENIGMA-Epilepsy | local |
 | `ldsc_genetic_correlation/` | Pairwise genetic correlations between GWAS summary statistics with LDSC, plus heatmap and forest plot | local or HPC |
 | `family_prs/` | PRS in families of the case cohort: QC of a family VCF against the case cohort, ancestry, carriers of the proband's variant, scoring with the main-analysis weights, within-family tests | local |
+| `pokemon_structure/` | Rare missense variants of two groups compared on the protein structure with POKEMON, new case groups added to a collaborator's cross-phenotype comparison, corrected P grid and structure images | local (conda) |
 | `prs_case_only_workshop/` | Teaching workshop: PRS within a case-only cohort, comparing genotype-defined groups, on a simulated cohort (R notebooks and a Shiny app) | local (RStudio) |
 
 Each folder has its own README with inputs, configuration and run order.
